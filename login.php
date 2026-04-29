@@ -35,7 +35,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <div class="brand-mark">
             <img src="incl/images/logo.png" alt="Logo">
         </div>
-        <h1>Mbizo's Trading and Projects</h1>
+        <h1>JHSDealerShop</h1>
         <p>Secure access portal</p>
     </div>
 
